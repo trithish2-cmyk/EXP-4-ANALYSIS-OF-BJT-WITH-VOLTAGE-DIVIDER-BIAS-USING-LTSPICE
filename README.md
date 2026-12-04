@@ -21,11 +21,20 @@ S. No.	VCC (V)	VB (V)	VE (V)	VC (V)	VBE (V)	VCE (V)	IB (µA)	IC (mA)
 8								
 9								
 10								
+Circuit diagram:
+
+<img width="766" height="686" alt="image" src="https://github.com/user-attachments/assets/cf80f9b0-70f2-4825-9030-6b91f1cefcc7" />
 
 
 Simulation Results :
 
+<img width="766" height="682" alt="image" src="https://github.com/user-attachments/assets/3416cb97-d5c1-4726-9716-953cdfbdb4ff" />
 
+<img width="771" height="678" alt="image" src="https://github.com/user-attachments/assets/043e450d-16f6-4ef5-90d9-10e08044e643" />
+
+<img width="762" height="678" alt="image" src="https://github.com/user-attachments/assets/42a14278-460d-45fd-b50c-8ed5726e3033" />
+
+<img width="763" height="673" alt="image" src="https://github.com/user-attachments/assets/675920e8-c505-4b39-a5f9-06011e6d1fe1" />
 
 Calculated / Verified Values:
 Quantity	Expression	Value
